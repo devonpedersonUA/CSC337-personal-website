@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: #f9f9fb;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+header {
+  background-color: #1f2937;
+  color: #fff;
+  padding: 2.5rem 0;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 0.25rem;
+}
+
+.subtitle {
+  color: #d1d5db;
+  margin-bottom: 1.25rem;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 1.25rem;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  margin-bottom: 2.5rem;
+}
+
+h2 {
+  font-size: 1.4rem;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.card h3,
+.item h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.2rem;
+}
+
+.meta {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin-bottom: 0.6rem;
+}
+
+.card p {
+  margin-bottom: 0.75rem;
+}
+
+.card a,
+#contact a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.card a:hover,
+#contact a:hover {
+  text-decoration: underline;
+}
+
+.item {
+  margin-bottom: 1.25rem;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+footer {
+  border-top: 1px solid #e5e7eb;
+  padding: 1.5rem 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
